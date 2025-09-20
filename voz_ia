@@ -1,0 +1,21 @@
+import pyttsx3
+
+#Inicio de motor
+engine = pyttsx3.init()
+
+#configurar parametros
+engine.setProperty('rate', 150)
+engine.setProperty('volume', 0.9)
+
+#seleccionar voz
+voices= engine.getProperty('voices')
+#for i,voz in enumerate(voices):
+    #print(f"{voz.name}")
+
+engine.setProperty('voice', voices[0].id)
+
+#sus primeras palabras
+engine.say("dile que diga, humungosaurio hasta la muerte, tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung tung sajur")
+
+#correr
+engine.runAndWait()
